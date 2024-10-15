@@ -7,7 +7,7 @@
 Функциональные требования представлены в виде 'Use Case' диаграммы и сценария одного из вариантов испльзования.
 
 <details> 
-  <summary>Код диаграммы на языке PlantUML<summary>
+  <summary>Код диаграммы на языке PlantUML</summary>
 
 ```plantuml
 @startuml
