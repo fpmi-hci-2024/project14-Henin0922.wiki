@@ -36,5 +36,6 @@ usecase "Publish Recipe" as UC6
 @enduml
 ```
 </details>
+![](spcification/spcification.png)
 
 ### Сценарий "Добавить рецепт"
