@@ -8,8 +8,8 @@
 
 <details> 
   <summary>Код диаграммы на языке PlantUML<summary>
-  '''plantuml
 
+  ```plantuml
 @startuml
 left to right direction
 actor "biogger" as bl
@@ -23,16 +23,19 @@ usecase "Edit Article" as UC4
 usecase "Delete Article" as UC5
 usecase "Publish Article" as UC6
 }
- bl-->UC1
- bl-->UC2
- vw-->UC2
+
+ bl --> UC1
+ bl --> UC2
+
+ vw --> UC2
+
  UC2 <|-- UC3
  UC2 <|-- UC4
  UC2 <|-- UC5
  UC2 <|-- UC6
 @enduml
-'''
-<details>
+```
+</details>
 
 ![](specification.png)
 
