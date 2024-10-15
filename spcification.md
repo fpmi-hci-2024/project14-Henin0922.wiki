@@ -9,7 +9,7 @@
 <details> 
   <summary>Код диаграммы на языке PlantUML<summary>
 
-  ```plantuml
+```plantuml
 @startuml
 left to right direction
 actor "biogger" as bl
