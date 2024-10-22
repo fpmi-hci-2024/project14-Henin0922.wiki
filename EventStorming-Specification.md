@@ -96,4 +96,4 @@ blog_service --> moderation_service
 ```
 </details>
 
-![](EventStorming-Specification\EventStorming-Specification.png)
+![](EventStorming-Specification\EventStorming.png)
