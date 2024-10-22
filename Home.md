@@ -7,4 +7,5 @@
 * ﻿﻿[объектная модель](object-model)
 * ﻿﻿[Стратегия дизайна](design-strategy)
 * [Спецификация](spcification)
-* [Спецификация_EventStorming](EventStorming Specification)
+* [EventStorming](EventStorming-Specification)
+
