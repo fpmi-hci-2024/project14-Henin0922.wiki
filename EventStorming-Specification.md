@@ -1,4 +1,4 @@
-# Характеристики китайского и белорусского продуктового сайта EventStorming
+#  Спецификация сайта китайской и белорусской гастрономии EventStorming
 
 ## EventStorming
 
@@ -96,4 +96,4 @@ blog_service --> moderation_service
 ```
 </details>
 
-![](eventstorming\eventstorming.png)
+![](EventStorming-Specification\EventStorming-Specification.png)
