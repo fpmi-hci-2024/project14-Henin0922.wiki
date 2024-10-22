@@ -7,4 +7,7 @@
 * ﻿﻿[объектная модель](object-model)
 * ﻿﻿[Стратегия дизайна](design-strategy)
 * [Спецификация](spcification)
+<<<<<<< HEAD
 * [Спецификация_EventStorming](EventStorming Specification)
+=======
+>>>>>>> ad1dfd4115788c6cb1c78b7a74c302c745e2368d
