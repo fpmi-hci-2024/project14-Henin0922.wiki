@@ -9,5 +9,6 @@
 * [Спецификация](spcification)
 * [Спецификация EventStorming](EventStorming-Specification)
 * [Event Modeling](Event-Modeling)
+* [Архитектура модели C4](C4)
 
 
