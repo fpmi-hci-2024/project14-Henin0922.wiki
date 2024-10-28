@@ -8,4 +8,6 @@
 * ﻿﻿[Стратегия дизайна](design-strategy)
 * [Спецификация](spcification)
 * [Спецификация EventStorming](EventStorming-Specification)
+* [Event Modeling](Event-Modeling)
+
 
