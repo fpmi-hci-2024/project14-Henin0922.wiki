@@ -11,6 +11,6 @@
 * [Event Modeling](Event-Modeling)
 * [Архитектура модели C4](C4)
 * [Проектирование модели требований и реестра вариантов использования](Requirements-Model-and-Use-Case)
-
+* [Проектирование физических моделей базы данных](Physical-Database)
 
 
